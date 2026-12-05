@@ -2,7 +2,7 @@
 
 **PIOS is the blueprint. Liquid Software is how an individual instance takes shape through use.**
 
-PIOS Solo Liquid starts from a minimal owner-controlled VM, the PIOS blueprint and an agent capable of realizing it. A native **Builder** develops the capabilities that actual use calls for. A capability may be fulfilled by an agent, a documented Skill, existing tools, dedicated software or a combination.
+PIOS Solo Liquid starts from a minimal owner-controlled VM, the PIOS blueprint and **Claude Code CLI or Codex CLI** as its agent. A native **Builder** develops the capabilities that actual use calls for. A capability may be fulfilled by an agent, a documented Skill, existing tools, dedicated software or a combination.
 
 This repository is the canonical source for the **PIOS Solo Liquid master**, a distinct implementation approach within PIOS. The shared [PIOS framework](https://github.com/peecos/pios) remains authoritative for PIOS-wide architecture and contracts. [Liquid Software](https://valto.github.io/liquid/) supplies the principles of information continuity, adaptive interfaces, capability economics and stable evolution.
 
@@ -32,18 +32,21 @@ The VM houses PIOS itself. Independent applications and assistants use it throug
 
 The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged into the website source; the live website still awaits its separate Lovable publish step as of December 5, 2026.
 
-Version **0.2**, dated **December 5, 2026**, adds initial interface contracts, bootstrap and native Builder Skill drafts, an explicit handoff and external-agent standby policy, and a minimal golden-image profile. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
+Version **0.3**, dated **December 5, 2026**, requires Claude Code CLI or Codex CLI for setup and native PIOS agents. It retains the interface contracts, bootstrap/Builder Skill drafts, native handoff, external standby and golden-image design; CLI interaction is sufficient for first use. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
 
 ## Starting interfaces and setup
 
-The intended first interaction is a conversation with native PIOS: give it one
-item, retrieve it and inspect what is available. A small browser console is the
-default golden-image entry. A selected machine adapter can let an existing
-assistant or application use the same governed capabilities. A protected owner
-administration/recovery route remains available if normal interaction fails.
+The first interaction is native Claude Code or Codex CLI conversation in the
+PIOS VM: give PIOS one item, retrieve it and inspect what is available. PIOS
+roles live in shared instructions and Skills, with durable instance context.
+A browser console or machine adapter is optional and uses the same governed
+capabilities. A protected owner recovery route remains available. No custom
+agent platform, SDK-based agent host or separate direct-API reasoning loop
+is part of this profile; ordinary tools and capability code remain permitted.
 
 Read the requirements and instruction drafts:
 
+- [Claude Code CLI / Codex CLI agent profile](docs/cli-agent-profile.md)
 - [First interfaces and their Liquid contracts](docs/initial-interfaces.md)
 - [Bootstrap, native acceptance and external-agent standby](docs/bootstrap-and-handoff.md)
 - [Minimal golden-image profile and release evidence](docs/golden-image.md)

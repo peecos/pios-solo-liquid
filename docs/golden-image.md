@@ -1,7 +1,7 @@
 # Minimal PIOS Solo Liquid golden image
 
-Status: selected design direction, version 0.1, December 5, 2026. **No image
-artifact is released by this document.** Formats, platform, runtime, image
+Status: selected design direction, version 0.2, December 5, 2026. **No image
+artifact is released by this document.** Formats, platform, exact CLI version, image
 location and measured resource requirements remain to be selected and tested.
 
 A golden image is a prepared starting realization of Liquid. It saves repeated
@@ -16,14 +16,17 @@ adds only what its supported platform needs.
 
 ## Included in the minimal seed
 
-- A maintained base OS and the selected agent runtime/tool dependencies, with
-  exact versions and build instructions.
+- A maintained base OS and **Claude Code CLI or Codex CLI**, with its required
+  tool dependencies, exact versions, official source and build/install recipe.
+  Verify the selected distribution's packaging/redistribution terms.
 - Pinned PIOS/Liquid foundation references and enough locally available
   documentation to understand startup and recovery without the setup agent.
-- Bootstrap and native Builder Skills, plus the minimal native request handling
-  needed to serve the first owner interaction. Roles can share a runtime.
-- A small browser entry for protected first-run setup, text conversation,
-  deliberate text/file intake, receipt/status display and exact-item retrieval.
+- Shared bootstrap and native Builder Skills/instructions with durable PIOS
+  context, loaded through the selected CLI's supported mechanisms. Roles may
+  share a CLI session; no agent SDK, custom agent service or direct-API loop.
+- A documented native CLI entry for protected first-run setup, text conversation,
+  deliberate intake, receipts/status and exact retrieval. A browser console
+  is optional and must not introduce another agent engine.
 - The selected baseline's minimal preservation and recovery mechanisms,
   logically distinct PIOS information zones, and scoped operating records.
 - Durable startup/restart behavior, bounded diagnostics and an owner recovery
@@ -31,14 +34,16 @@ adds only what its supported platform needs.
 
 A build manifest lists what is present and verified. An optional adapter or
 connector is not advertised as available merely because its recipe is included.
-A chosen runtime must be runnable on the supported platform and have its own
-restart/context behavior; a set of instruction files alone is not a running agent.
+The selected CLI must run on the supported platform, load the shared PIOS
+instructions and have a documented restart/re-entry/context procedure. Copied
+instructions alone do not establish an executing agent. Follow the
+[CLI agent profile](cli-agent-profile.md).
 
 ## Unique first-run setup
 
 The instance begins unbound. Establish or confirm the owner's identity and
 administration/recovery route, generate its unique instance identity, connect
-the owner-selected authorized intelligence route and resource limits, and
+the owner-selected approved CLI authentication/service arrangement and resource limits, and
 select storage plus the independent recovery destination/policy. Use protected
 credential entry and custody. Do not store secrets in conversation or ordinary
 System records. If an existing delegation supplies these choices, use it without
@@ -58,7 +63,8 @@ be optional; an on-demand verified copy may satisfy the selected first-use scope
 ## Contents that must not be cloned
 
 Do not include owner information, prior conversations, provider tokens, private
-keys, shared owner credentials, pre-enrolled devices or standing access for the
+keys, authenticated CLI profiles or personal session history, shared owner
+credentials, pre-enrolled devices or standing access for the
 image producer/setup agent. Remove build-time secrets and temporary grants.
 Regenerate machine/host and instance identity material according to the selected
 platform's documented image preparation procedure; verify uniqueness by booting
@@ -73,7 +79,7 @@ a public image by assuming selected folders contain all sensitive state.
 
 A publishable image release records:
 
-- Source and recipe revision, base-image origin, runtime/dependency versions,
+- Source and recipe revision, base-image origin, CLI/dependency versions,
   license/redistribution terms, supported architecture/hypervisor and actual
   artifact format and location.
 - Artifact checksum, authenticated release provenance and a build/dependency
@@ -95,6 +101,9 @@ Start with one supported profile. Additional clouds and disk formats need their
 own demonstrated boot evidence rather than an unsupported portability claim.
 
 ## Why this remains Liquid
+
+The image prepares a CLI-based starting environment, shared instructions and
+ordinary capability tools. It does not prebuild a custom agent platform.
 
 The image is selective materialization of a repeated need: getting a dependable
 starting environment. Its value is reduced setup effort and earlier useful
