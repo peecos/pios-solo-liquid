@@ -30,7 +30,7 @@ The VM houses PIOS itself. Independent applications and assistants use it throug
 
 ## Current status
 
-The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged in [website PR #3](https://github.com/peecos/peecos-web/pull/3); the live website still awaits its separate Lovable publish step as of December 5, 2026.
+The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged into the website source; the live website still awaits its separate Lovable publish step as of December 5, 2026.
 
 Version **0.1**, dated **December 5, 2026**, establishes the master blueprint. It is a documentation release. There is no released Liquid bootstrap, installer or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
 

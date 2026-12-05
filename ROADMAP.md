@@ -16,7 +16,7 @@ Owner direction on December 5, 2026 selects a separate repository and master und
 
 ## Publication checkpoint — December 5, 2026
 
-The public repository and GitHub Pages master are live. The published HTML exactly matches the committed master. Website PR #3 is merged into peecos-web main and adds the overview, master, static fallback and discovery links. All 13 website tests, the production build, TypeScript checks and desktop/mobile browser checks passed; one independent publication review found no material issues.
+The public repository and GitHub Pages master are live. The published HTML exactly matches the committed master. The website integration is merged into its main source branch and adds the overview, master, static fallback and discovery links. All 13 website tests, the production build, TypeScript checks and desktop/mobile browser checks passed; one independent publication review found no material issues.
 
 The production peecos.org routes still render the previous site's 404 page. The remaining publication action is **Publish → Publish changes** in the existing connected Lovable project, followed by live verification of both new routes and the static master. Milestone 1 remains current until that exit passes.
 
