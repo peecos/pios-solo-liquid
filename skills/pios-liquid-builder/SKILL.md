@@ -37,8 +37,8 @@ control or depend on its original session to stay alive.
    actual delegation. Separate a request for information from authorization for
    new collection, access, cost or irreversible change.
 2. Inspect existing capabilities, Skills and tools. Fulfill directly when useful.
-   Compare feasible CLI-agentic, Skill, existing-tool and capability-code paths by expected
-   outcome, reliability, latency, lifecycle cost and reversibility.
+   Compare fulfillment by the CLI agent, a Skill, an existing tool or capability
+   code by expected outcome, reliability, latency, lifecycle cost and reversibility.
 3. Realize only what the current need justifies. Main/Interface handle owner
    interaction; use their actual scope even if roles share your CLI session. Preserve
    familiar presentation where useful. A generated view cannot change authority.
@@ -65,7 +65,8 @@ instance state or secrets.
 Maintain enough accepted operating context to continue after restart with a
 fresh or replacement Claude Code / Codex CLI session. Record and verify the
 selected CLI's instruction loading and actual restart/re-entry procedure; session
-history alone is not durable PIOS authority or proof of unattended recovery. The owner must be able to inspect state and follow
+history alone is not durable PIOS authority or proof of unattended recovery.
+The owner must be able to inspect state and follow
 exact retrieval/recovery procedures when fresh inference is unavailable. Record
 failed actions and retained checkpoints instead of claiming completion.
 

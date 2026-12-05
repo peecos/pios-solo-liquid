@@ -66,7 +66,11 @@ interfaces to the same capabilities; they must not introduce another agent
 engine. Ordinary tools and capability code remain permitted when useful.
 This corrects the generic runtime and mandatory browser seed in Master 0.2.
 
-Step 2a is being aligned to this explicit implementation choice. Steps 2b/2c
+Step 2a is aligned to this explicit implementation choice in Master 0.3.
+Both Skills and all 40 local document links validate; all 13 website tests,
+TypeScript and the production build pass. The combined independent publication
+review found no material issues. These checks validate documentation and
+publication, not CLI execution. Steps 2b/2c
 must verify the selected CLI, instruction loading, durable context, owner access,
 restart/re-entry and setup-to-native handoff. No CLI install or VM proof is
 claimed by this correction.
