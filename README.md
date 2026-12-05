@@ -32,7 +32,30 @@ The VM houses PIOS itself. Independent applications and assistants use it throug
 
 The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged into the website source; the live website still awaits its separate Lovable publish step as of December 5, 2026.
 
-Version **0.1**, dated **December 5, 2026**, establishes the master blueprint. It is a documentation release. There is no released Liquid bootstrap, installer or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
+Version **0.2**, dated **December 5, 2026**, adds initial interface contracts, bootstrap and native Builder Skill drafts, an explicit handoff and external-agent standby policy, and a minimal golden-image profile. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
+
+## Starting interfaces and setup
+
+The intended first interaction is a conversation with native PIOS: give it one
+item, retrieve it and inspect what is available. A small browser console is the
+default golden-image entry. A selected machine adapter can let an existing
+assistant or application use the same governed capabilities. A protected owner
+administration/recovery route remains available if normal interaction fails.
+
+Read the requirements and instruction drafts:
+
+- [First interfaces and their Liquid contracts](docs/initial-interfaces.md)
+- [Bootstrap, native acceptance and external-agent standby](docs/bootstrap-and-handoff.md)
+- [Minimal golden-image profile and release evidence](docs/golden-image.md)
+- [Instance capability-record example](docs/capability-record.md)
+- [External bootstrap / owner-requested support Skill](skills/pios-liquid-bootstrap/SKILL.md)
+- [Native PIOS Builder Skill](skills/pios-liquid-builder/SKILL.md)
+
+A setup agent uses the bootstrap Skill, then proves that the native Builder can
+operate without its session or credentials and stands down. It remains an
+owner-requested helper. Fresh-VM and golden-image routes must pass the same
+first-use, handoff and recovery checks. Merely reading or installing the Skills
+does not establish a runnable agent or a completed setup.
 
 ## Contributing and source authority
 
