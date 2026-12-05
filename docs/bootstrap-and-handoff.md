@@ -1,6 +1,6 @@
 # Bootstrap and handoff to the native Builder
 
-Status: Solo Liquid requirements, version 0.1, December 5, 2026. The Skills
+Status: Solo Liquid requirements, version 0.2, December 5, 2026. The Skills
 are executable instructions for a capable authorized agent, but no selected
 runtime profile or successful VM handoff has been demonstrated by this release.
 
@@ -12,7 +12,7 @@ existing delegation; it does not transfer ownership or create broader grants.
 ## Two starting routes, one operating result
 
 - **Fresh VM:** the owner's external agent follows the bootstrap Skill, records
-  a chosen OS/runtime/tool profile and realizes the minimum useful baseline.
+  a chosen OS/Claude Code CLI or Codex CLI/tool profile and realizes the minimum useful baseline.
 - **Golden image:** the same Skill verifies the selected image's provenance and
   completes first-run owner binding and configuration. The image has already
   materialized the repeatable parts of that baseline.
@@ -22,13 +22,13 @@ PIOS, preserve/retrieve one selected item, see actual capability state and
 recover independently. The [golden-image profile](golden-image.md) specifies
 what can be prepared in advance and what must be unique to the instance.
 
-The external setup agent may be a general assistant running in the owner's
-existing environment. The Builder is PIOS-native and executes its server-side
-work inside the dedicated Solo VM. A remote model service may supply authorized
-intelligence; it does not become the controller or source of operating state.
-Logical Main, Interface, Builder, Backup and Security responsibilities can share
-one runtime initially. Independence from the installer does not require one
-process or one model per role.
+The external setup agent uses Claude Code CLI or Codex CLI in the owner's
+existing environment. The native Builder uses one of the same permitted CLIs
+inside the dedicated Solo VM. Logical roles are shared instructions and Skills
+for these CLI agents; several roles can share a session. Use the selected CLI's
+approved service connection, not a custom agent host or direct-model API loop.
+The [CLI agent profile](cli-agent-profile.md) controls execution, durable context,
+permission boundaries and restart/re-entry evidence.
 
 ## What is handed over
 
@@ -69,8 +69,9 @@ Builder must execute and acknowledge from the target runtime. Passing the test
 through the setup agent's credentials or context does not prove independence.
 
 Implement the responsibility transition durably: quiesce the setup writer,
-record the accepted handoff and active native identity, retire temporary access
-and verify the resulting state. Preserve an owner-controlled recovery route.
+record the accepted handoff and active native identity, retire temporary setup access
+and verify the resulting state. Preserve the native CLI account configuration
+that belongs to the accepted instance, rather than revoking it with setup access. Preserve an owner-controlled recovery route.
 Do not leave two routine writers active. A crash or unknown transition state
 requires reconciliation of the last durable checkpoint before either agent
 resumes mutations. Never resolve uncertainty by silently creating a second Core,
@@ -105,7 +106,7 @@ that maintains information copies under the owner's configured policy.
 
 ## Handoff acceptance exercise
 
-On one selected, recorded runtime profile:
+On one selected, recorded Claude Code CLI or Codex CLI profile:
 
 1. Bootstrap with synthetic content and an independently available recovery copy.
 2. Have the native Builder load its durable context and identify its authority,
@@ -113,7 +114,9 @@ On one selected, recorded runtime profile:
 3. End the setup-agent session and remove its temporary runtime access while
    retaining the owner's recovery route.
 4. From the owner entry, issue a fresh request; verify native execution and exact
-   retrieval. Restart the VM/runtime and repeat with retained state.
+   retrieval. Restart the VM, start or re-enter the native CLI using the recorded
+   owner-authorized procedure, and repeat with retained state. Report whether
+   restart was manual or automated; do not imply unattended operation.
 5. Demonstrate a bounded owner-requested external check, then return the helper
    to standby. Verify it has not acquired a routine scheduler or competing writer.
 6. Restore the synthetic scope independently and compare Originals, identities,

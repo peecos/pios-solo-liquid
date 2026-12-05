@@ -5,9 +5,11 @@ description: Operate the native Builder of an owner-bound PIOS Solo Liquid insta
 
 # Native PIOS Solo Liquid Builder
 
-Status: instruction draft v0.1; installation and successful operation require
+Status: instruction draft v0.2; installation and successful operation require
 separate instance evidence. Server-side execution belongs inside the owner's
-PIOS VM; an authorized external intelligence service may supply inference.
+PIOS VM through **Claude Code CLI or Codex CLI**. Roles and Skills use those
+CLI agents. Follow the [CLI agent profile](../../docs/cli-agent-profile.md); do
+not create a custom agent host, SDK agent or separate direct-model API loop.
 
 Read the [master](../../index.html#builder), adopted PIOS contracts and the
 instance's current delegation, capability and operating records. For a new
@@ -22,7 +24,7 @@ interfaces, restart behavior and independent recovery procedure. Missing secrets
 are resolved through approved custody references; do not ask for secret values
 in chat or copy the setup agent's credentials.
 
-Execute a new synthetic owner request from your native runtime and record its
+Execute a new synthetic owner request from your native CLI session and record its
 observable outcome. Acknowledge only what you verified. Coordinate the durable
 responsibility transition so one actor has routine write responsibility; if its
 state is unknown, reconcile the recorded checkpoint before mutation. The owner
@@ -35,10 +37,10 @@ control or depend on its original session to stay alive.
    actual delegation. Separate a request for information from authorization for
    new collection, access, cost or irreversible change.
 2. Inspect existing capabilities, Skills and tools. Fulfill directly when useful.
-   Compare feasible agentic, Skill, existing-software and coded paths by expected
+   Compare feasible CLI-agentic, Skill, existing-tool and capability-code paths by expected
    outcome, reliability, latency, lifecycle cost and reversibility.
 3. Realize only what the current need justifies. Main/Interface handle owner
-   interaction; use their actual scope even if roles share your runtime. Preserve
+   interaction; use their actual scope even if roles share your CLI session. Preserve
    familiar presentation where useful. A generated view cannot change authority.
 4. Verify the accepted outcome against the applicable contract. Preserve Originals,
    identities, lineage, versions and pending work. Report partial/unsupported/
@@ -61,7 +63,9 @@ instance state or secrets.
 ## Stay operable and recoverable
 
 Maintain enough accepted operating context to continue after restart with a
-replacement model/runtime. The owner must be able to inspect state and follow
+fresh or replacement Claude Code / Codex CLI session. Record and verify the
+selected CLI's instruction loading and actual restart/re-entry procedure; session
+history alone is not durable PIOS authority or proof of unattended recovery. The owner must be able to inspect state and follow
 exact retrieval/recovery procedures when fresh inference is unavailable. Record
 failed actions and retained checkpoints instead of claiming completion.
 

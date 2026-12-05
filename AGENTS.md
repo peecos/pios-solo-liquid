@@ -7,6 +7,7 @@ Read README.md, index.html and ROADMAP.md before changes.
 - This is the canonical public master for PIOS Solo Liquid. The peecos/pios master governs shared PIOS architecture, semantics, compatibility and owner authority.
 - Liquid Software principles inform realization choices; a publication here does not silently change the upstream PIOS framework or another implementation.
 - Preserve the owner's central intention: minimal initial VM; PIOS emerges through actual usage; native Builder realizes capabilities, which may remain Skills rather than dedicated software.
+- All setup and native PIOS agents use Claude Code CLI or Codex CLI. Read docs/cli-agent-profile.md before agent/runtime or bootstrap work. Roles are Skills/instructions for these CLI agents; do not introduce an agent SDK, custom agent platform or separate direct-model API reasoning loop. Ordinary tools and capability software remain permitted. CLI interaction is sufficient for first use; browser/machine interfaces are optional.
 - Keep the dedicated server VM for PIOS itself. Independent applications and assistants normally run outside it. Native device interfaces remain part of PIOS on their devices.
 - The bootstrap must preserve accepted information and enforce owner authority. Describe implementation evidence honestly.
 

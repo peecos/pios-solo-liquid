@@ -12,7 +12,7 @@ This is the roadmap for the shared PIOS Solo Liquid blueprint and reference work
 
 ## Current milestone
 
-Owner direction on December 5, 2026 selects a separate repository and master under the peecos ecosystem. The concept and public repository are established; peecos.org publication remains open. The owner additionally selects initial interfaces, explicit transfer to the native Builder, external-agent standby and a minimal golden-image option. Bootstrap design proceeds while website publication awaits its separate publish step. This does not select a runtime provider or activate a personal instance.
+Owner direction on December 5, 2026 selects a separate repository and master under the peecos ecosystem. The concept and public repository are established; peecos.org publication remains open. The owner additionally selects initial interfaces, explicit transfer to the native Builder, external-agent standby and a minimal golden-image option. Bootstrap design proceeds while website publication awaits its separate publish step. The owner now restricts all setup and native PIOS agents to Claude Code CLI or Codex CLI. This selects the permitted agent implementations; exact versions, authentication/billing and live instance activation remain unselected.
 
 ## Publication checkpoint — December 5, 2026
 
@@ -30,7 +30,7 @@ level or a change to an existing owner's production roadmap.
 | Step | Status | Acceptance |
 | --- | --- | --- |
 | 2a. Define the starting contract | Complete — documentation validated | Public initial-interface contracts, bootstrap and native Builder Skills, handoff/re-entry rules and golden-image requirements agree on a verifiable first-use outcome. |
-| 2b. Prove fresh-VM bootstrap | Planned | Record one selected runtime profile and a reproducible setup run; native Builder handles a fresh owner request after setup-agent access is withdrawn; exact item retrieval survives restart and independent recovery. |
+| 2b. Prove fresh-VM bootstrap | Planned | Record one selected Claude Code CLI or Codex CLI profile and a reproducible setup run; native Builder handles a fresh owner request after setup-agent access is withdrawn; exact item retrieval survives restart and independent recovery. |
 | 2c. Build and prove the golden image | Planned | Publish a reproducible, unbound minimal image with provenance, checksum and support scope; two independent boots have unique identities and no inherited credentials; the same 2b acceptance passes. |
 
 One working first-use capability is sufficient. Browser, conversation and
@@ -53,9 +53,27 @@ This completes documentation step 2a. Fresh-VM operation, native independence,
 restart/recovery and image boot acceptance have not been demonstrated. Steps
 2b/2c remain open; no operating profile or image is advertised as released.
 
+## CLI agent correction — December 5, 2026
+
+All setup and native PIOS agents must execute through **Claude Code CLI or
+Codex CLI**. PIOS roles are documented responsibilities realized by these
+CLI agents and Skills. A custom agent framework, SDK-based agent host or
+separate direct-model API reasoning loop is outside this profile.
+
+The first-use and golden-image requirements now accept native CLI interaction
+as the complete initial owner entry. Browser and machine adapters are optional
+interfaces to the same capabilities; they must not introduce another agent
+engine. Ordinary tools and capability code remain permitted when useful.
+This corrects the generic runtime and mandatory browser seed in Master 0.2.
+
+Step 2a is being aligned to this explicit implementation choice. Steps 2b/2c
+must verify the selected CLI, instruction loading, durable context, owner access,
+restart/re-entry and setup-to-native handoff. No CLI install or VM proof is
+claimed by this correction.
+
 ## Next work
 
-Select one authorized runtime and implement the 2b first-use loop. Reuse that exact baseline for the golden image
+Select one authorized Claude Code CLI or Codex CLI profile and implement the 2b first-use loop. Reuse that exact baseline for the golden image
 in 2c. Provider, model, spending and personal-data decisions belong to the
 implementation run; no provider account or image artifact is selected here.
 

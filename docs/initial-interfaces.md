@@ -1,6 +1,6 @@
 # First interfaces and their Liquid contracts
 
-Status: Solo Liquid starting-profile requirements, version 0.1, December 5,
+Status: Solo Liquid starting-profile requirements, version 0.2, December 5,
 2026. These interfaces are specified, not yet released or VM-validated.
 Authority: [master sections 10–12](../index.html#contracts), the selected
 [PIOS framework contracts](https://github.com/peecos/pios), and the owner's
@@ -15,10 +15,14 @@ agent's chat cannot be the only way to operate the instance.
 
 | Surface | First useful interaction | Starting profile |
 | --- | --- | --- |
-| Conversation with native PIOS | “Keep this note”, “Find the file I gave you”, “What can you do now?”, “Make me a view of these items” | Required owner entry. Text is sufficient. Main/Interface handle the request; Builder realizes a missing capability within its authority. These roles can share one runtime. |
-| Small owner console in a browser | Complete first-run setup; chat or submit text/files; see accepted items and pending work; download the Original; inspect operating, access and recovery status | Default golden-image entry. An empty-VM developer profile may first use a native terminal conversation, but must declare that limitation. The console can be a thin stable shell using existing tools. |
+| Conversation with native PIOS | “Keep this note”, “Find the file I gave you”, “What can you do now?”, “Make me a view of these items” | Required owner entry through Claude Code CLI or Codex CLI in the PIOS VM. Main/Interface and Builder are documented roles and Skills; they may share a CLI session. |
+| Small owner console in a browser | Complete first-run setup; chat or submit text/files; see accepted items and pending work; download the Original; inspect operating, access and recovery status | Optional convenience interface. Native CLI conversation is sufficient for fresh-VM and golden-image first use. The console may expose the same capabilities but must not add another agent engine. |
 | Governed machine interface | An owner's existing assistant or application requests available capabilities, submits an item or retrieves permitted information | Optional first entry when selected. Bind one documented API, MCP adapter or agent-message format to the same accepted semantics and identity rules. Do not promise all adapters at launch. |
-| Owner recovery / administration | Reach instructions and diagnostic state when the model or normal interface is unavailable; restore the selected independent copy | Required recovery route. A protected VM console or SSH route is sufficient; it is not the ordinary-user interface. |
+| Owner recovery / administration | Reach instructions and diagnostic state when the model or normal interface is unavailable; restore the selected independent copy | Required recovery route. A protected VM console or SSH route is sufficient; it can also provide normal access to the native CLI. Recovery must remain possible without fresh model inference. |
+
+Use the [CLI agent profile](cli-agent-profile.md). All PIOS agentic fulfillment
+uses Claude Code CLI or Codex CLI; ordinary deterministic tools may serve
+capabilities directly. No custom agent host or SDK is required.
 
 No dedicated mobile app, voice channel, email connector or broad historical
 import is required to begin. The Builder can add an owner-selected one later.
@@ -26,7 +30,8 @@ Do not describe an existing PIOS app as compatible with Liquid until its actual
 contract and end-to-end behavior have been verified.
 
 A golden-image first run should require only the instance's necessary owner
-binding/access setup, an authorized intelligence connection and resource
+binding/access setup, the selected CLI
+account/authentication arrangement and resource
 limits, and the selected storage/recovery policy. Reuse the deploying owner's
 valid choices; do not ask again merely because the native agent is different.
 Model credentials must enter protected custody, not chat transcripts.
@@ -88,7 +93,7 @@ implementation must make the following outcomes observable:
    and independently available recovery material; compare original bytes and
    important identities/relationships, not just a successful process start.
 
-An interface may initially present these outcomes through conversation and a
-small item list. A search index, vector database or bespoke application is not
+The native CLI may initially present these outcomes through conversation and a
+simple item listing. A search index, vector database or bespoke application is not
 an acceptance prerequisite. Existing mandatory PIOS contract requirements
 still apply to any claimed compatibility level.
