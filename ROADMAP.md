@@ -29,7 +29,7 @@ level or a change to an existing owner's production roadmap.
 
 | Step | Status | Acceptance |
 | --- | --- | --- |
-| 2a. Define the starting contract | In progress | Public initial-interface contracts, bootstrap and native Builder Skills, handoff/re-entry rules and golden-image requirements agree on a verifiable first-use outcome. |
+| 2a. Define the starting contract | Complete — documentation validated | Public initial-interface contracts, bootstrap and native Builder Skills, handoff/re-entry rules and golden-image requirements agree on a verifiable first-use outcome. |
 | 2b. Prove fresh-VM bootstrap | Planned | Record one selected runtime profile and a reproducible setup run; native Builder handles a fresh owner request after setup-agent access is withdrawn; exact item retrieval survives restart and independent recovery. |
 | 2c. Build and prove the golden image | Planned | Publish a reproducible, unbound minimal image with provenance, checksum and support scope; two independent boots have unique identities and no inherited credentials; the same 2b acceptance passes. |
 
@@ -39,10 +39,23 @@ become prerequisites. Each released starting profile states exactly which
 interfaces it includes. Image availability must be supported by an artifact
 and a completed boot test, not a design document.
 
+## Starting-contract checkpoint — December 5, 2026
+
+Master 0.2 and six companion documents/Skills define the initial interfaces,
+capability-record convention, native handoff, external standby and golden-image
+release requirements. Both Skills pass structural validation. Document links
+and anchors, all 13 affected website tests, TypeScript, the production build,
+desktop/mobile rendering and the no-JavaScript master passed. One independent
+publication review found no material findings, including for initial setup,
+owner-requested check and interrupted-handoff scenarios.
+
+This completes documentation step 2a. Fresh-VM operation, native independence,
+restart/recovery and image boot acceptance have not been demonstrated. Steps
+2b/2c remain open; no operating profile or image is advertised as released.
+
 ## Next work
 
-Complete the 2a documentation package, then select one authorized runtime and
-implement the 2b first-use loop. Reuse that exact baseline for the golden image
+Select one authorized runtime and implement the 2b first-use loop. Reuse that exact baseline for the golden image
 in 2c. Provider, model, spending and personal-data decisions belong to the
 implementation run; no provider account or image artifact is selected here.
 
