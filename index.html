@@ -18,6 +18,8 @@
 .pios-liquid-document aside { font-size: .86rem; align-self: start; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; }
 .pios-liquid-document aside ol { padding-left: 0; list-style: none; margin: .75rem 0; }
 .pios-liquid-document aside li { margin: .4rem 0; }
+.pios-liquid-document .mobile-contents { display: none; }
+.pios-liquid-document summary { cursor: pointer; font-weight: 650; }
 .pios-liquid-document aside a { text-decoration: none; }
 .pios-liquid-document main { min-width: 0; }
 .pios-liquid-document h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.05; letter-spacing: -.045em; margin: .75rem 0 1.4rem; }
@@ -35,7 +37,7 @@
 .pios-liquid-document td:first-child { min-width: 135px; font-weight: 600; }
 .pios-liquid-document code { overflow-wrap: anywhere; font-size: .82em; }
 .pios-liquid-document footer { border-top: 1px solid #d9e3dd; padding: 2rem 0 0; margin-top: 3rem; font-size: .85rem; color: #4c655d; }
-@media (max-width: 800px) { .pios-liquid-document .layout { grid-template-columns: 1fr; gap: 2rem; padding-top: 2rem; } .pios-liquid-document aside { position: static; max-height: none; } .pios-liquid-document aside ol { columns: 2; column-gap: 1.5rem; } .pios-liquid-document aside li { break-inside: avoid; } }
+@media (max-width: 800px) { .pios-liquid-document .desktop-contents { display: none; } .pios-liquid-document .mobile-contents { display: block; } .pios-liquid-document .layout { grid-template-columns: 1fr; gap: 2rem; padding-top: 2rem; } .pios-liquid-document aside { position: static; max-height: none; } .pios-liquid-document aside ol { columns: 2; column-gap: 1.5rem; } .pios-liquid-document aside li { break-inside: avoid; } }
 @media (max-width: 460px) { .pios-liquid-document aside ol { columns: 1; } }
 @media print { .pios-liquid-document aside, .pios-liquid-document .topbar { display: none; } .pios-liquid-document .layout { display: block; padding: 0; } .pios-liquid-document { background: white; font-size: 11pt; } .pios-liquid-document section { break-inside: auto; } }
 </style>
@@ -44,7 +46,7 @@
 <div class="pios-liquid-document">
 <nav class="topbar" aria-label="Related resources"><a href="https://www.peecos.org/">peecos</a><a href="https://www.peecos.org/pios/master">PIOS framework</a><a href="https://github.com/peecos/pios-solo-liquid">GitHub repository</a><a href="https://valto.github.io/liquid/">Liquid Software</a><a href="#main">Skip to document</a></nav>
 <div class="layout">
-<aside aria-label="Table of contents"><strong>In this master</strong><ol><li><a href="#purpose">1. Purpose and identity</a></li>
+<aside aria-label="Table of contents"><div class="desktop-contents"><strong>In this master</strong><ol><li><a href="#purpose">1. Purpose and identity</a></li>
 <li><a href="#place-in-pios">2. Relationship to Solo, hosted and the framework</a></li>
 <li><a href="#recipe">3. Recipes, Skills and optional software</a></li>
 <li><a href="#economics">4. Economies of scope</a></li>
@@ -61,7 +63,24 @@
 <li><a href="#governance">15. Owner authority and instance autonomy</a></li>
 <li><a href="#evidence">16. Compatibility and evidence</a></li>
 <li><a href="#status">17. Status and development</a></li>
-<li><a href="#sources">18. Sources, attribution and open development</a></li></ol></aside>
+<li><a href="#sources">18. Sources, attribution and open development</a></li></ol></div><details class="mobile-contents"><summary>Contents</summary><ol><li><a href="#purpose">1. Purpose and identity</a></li>
+<li><a href="#place-in-pios">2. Relationship to Solo, hosted and the framework</a></li>
+<li><a href="#recipe">3. Recipes, Skills and optional software</a></li>
+<li><a href="#economics">4. Economies of scope</a></li>
+<li><a href="#bootstrap">5. The minimum starting environment</a></li>
+<li><a href="#boundaries">6. A dedicated PIOS VM</a></li>
+<li><a href="#information">7. What endures as implementations change</a></li>
+<li><a href="#agents">8. Native agent responsibilities</a></li>
+<li><a href="#builder">9. The Builder's operating loop</a></li>
+<li><a href="#contracts">10. Shared requests, different individual coverage</a></li>
+<li><a href="#entry-points">11. Several legitimate starting points</a></li>
+<li><a href="#interfaces">12. Interfaces around the need</a></li>
+<li><a href="#backup">13. Preserve now; reconstruct when needed</a></li>
+<li><a href="#continuity">14. Continuous intelligence, stable experience</a></li>
+<li><a href="#governance">15. Owner authority and instance autonomy</a></li>
+<li><a href="#evidence">16. Compatibility and evidence</a></li>
+<li><a href="#status">17. Status and development</a></li>
+<li><a href="#sources">18. Sources, attribution and open development</a></li></ol></details></aside>
 <main id="main">
 <header><div class="eyebrow">PIOS · Solo Liquid · Master 0.1</div><h1>PIOS Solo Liquid</h1>
 <p class="lead">An individual's PIOS, realized from its blueprint through use.</p>
