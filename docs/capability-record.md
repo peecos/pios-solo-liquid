@@ -1,11 +1,12 @@
 # Instance capability record: first intake and retrieval
 
-Status: documentation example, December 5, 2026. This is a proposed local record
+Status: documentation example, December 6, 2026. This is a proposed local record
 shape, not an adopted PIOS CRD, wire schema or proof of implementation. Reuse
 applicable shared contracts and record their exact versions when realizing it.
 Keep real instance records private in accepted System information. All agentic
-realizations follow the [Claude Code CLI / Codex CLI profile](cli-agent-profile.md);
-ordinary capability code does not authorize a separate agent engine.
+realizations follow the [agent choice and validation profile](agent-profile.md).
+Record recommendation and actual test coverage separately; runtime selection
+does not itself broaden the owner's delegation.
 
 ## Requirement
 
@@ -41,7 +42,7 @@ Record these facts when the capability is built; until then label it unimplement
 | Field | Required meaning |
 | --- | --- |
 | Identity and adopted requirement | Stable capability identity; source contract/CRD and selected version; explicit local additions or unresolved mappings |
-| Realization | Claude Code CLI or Codex CLI with instructions/Skills, existing tools, capability code or a combination; exact source and recipe versions; dependencies and chosen storage mechanism |
+| Realization | Selected agent/runtime with instructions/Skills, existing tools, capability code or a combination; exact source and recipe versions; dependencies and chosen storage mechanism |
 | Invocation and access | Real owner surface and machine adapter if supplied; authentication, scoped permissions and operator; no secret values |
 | Information treatment | Authoritative accepted records, Originals, pending work, Derived state, lineage and retained revisions |
 | Operating procedure | Start/restart, durable context, limits, status/readback, failure recovery and responsible native actor |
