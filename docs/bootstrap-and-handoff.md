@@ -1,6 +1,6 @@
 # Bootstrap and handoff to the native Builder
 
-Status: Solo Liquid requirements, version 0.2, December 5, 2026. The Skills
+Status: Solo Liquid requirements, version 0.3, December 6, 2026. The Skills
 are executable instructions for a capable authorized agent, but no selected
 runtime profile or successful VM handoff has been demonstrated by this release.
 
@@ -12,7 +12,7 @@ existing delegation; it does not transfer ownership or create broader grants.
 ## Two starting routes, one operating result
 
 - **Fresh VM:** the owner's external agent follows the bootstrap Skill, records
-  a chosen OS/Claude Code CLI or Codex CLI/tool profile and realizes the minimum useful baseline.
+  a chosen OS/agent/runtime/tool profile and realizes the minimum useful baseline.
 - **Golden image:** the same Skill verifies the selected image's provenance and
   completes first-run owner binding and configuration. The image has already
   materialized the repeatable parts of that baseline.
@@ -22,12 +22,13 @@ PIOS, preserve/retrieve one selected item, see actual capability state and
 recover independently. The [golden-image profile](golden-image.md) specifies
 what can be prepared in advance and what must be unique to the instance.
 
-The external setup agent uses Claude Code CLI or Codex CLI in the owner's
-existing environment. The native Builder uses one of the same permitted CLIs
-inside the dedicated Solo VM. Logical roles are shared instructions and Skills
-for these CLI agents; several roles can share a session. Use the selected CLI's
-approved service connection, not a custom agent host or direct-model API loop.
-The [CLI agent profile](cli-agent-profile.md) controls execution, durable context,
+The external setup agent works in the owner's existing environment. The native
+Builder executes inside the dedicated Solo VM; setup and native agents may
+differ. Any capable agent/runtime meeting the [agent profile](agent-profile.md)
+is eligible. Claude Code CLI and Codex CLI are recommended reference options
+and initial test targets, not exclusive or already VM-validated implementations.
+Logical roles use shared instructions and Skills; several may share a session.
+Use the selected agent's approved service connection and preserve durable context,
 permission boundaries and restart/re-entry evidence.
 
 ## What is handed over
@@ -70,7 +71,7 @@ through the setup agent's credentials or context does not prove independence.
 
 Implement the responsibility transition durably: quiesce the setup writer,
 record the accepted handoff and active native identity, retire temporary setup access
-and verify the resulting state. Preserve the native CLI account configuration
+and verify the resulting state. Preserve the native agent account configuration
 that belongs to the accepted instance, rather than revoking it with setup access. Preserve an owner-controlled recovery route.
 Do not leave two routine writers active. A crash or unknown transition state
 requires reconciliation of the last durable checkpoint before either agent
@@ -106,7 +107,7 @@ that maintains information copies under the owner's configured policy.
 
 ## Handoff acceptance exercise
 
-On one selected, recorded Claude Code CLI or Codex CLI profile:
+On one selected, recorded agent/runtime profile:
 
 1. Bootstrap with synthetic content and an independently available recovery copy.
 2. Have the native Builder load its durable context and identify its authority,
@@ -114,7 +115,7 @@ On one selected, recorded Claude Code CLI or Codex CLI profile:
 3. End the setup-agent session and remove its temporary runtime access while
    retaining the owner's recovery route.
 4. From the owner entry, issue a fresh request; verify native execution and exact
-   retrieval. Restart the VM, start or re-enter the native CLI using the recorded
+   retrieval. Restart the VM, start or re-enter the native agent using the recorded
    owner-authorized procedure, and repeat with retained state. Report whether
    restart was manual or automated; do not imply unattended operation.
 5. Demonstrate a bounded owner-requested external check, then return the helper

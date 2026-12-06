@@ -5,7 +5,7 @@ description: Establish an owner-authorized PIOS Solo Liquid instance from a fres
 
 # Bootstrap PIOS Solo Liquid and stand down
 
-Status: instruction draft v0.2. No runtime profile, image or successful VM
+Status: instruction draft v0.3. No runtime profile, image or successful VM
 bootstrap is certified by this Skill's presence.
 
 Read the [master](../../index.html#bootstrap),
@@ -13,10 +13,11 @@ Read the [master](../../index.html#bootstrap),
 [handoff contract](../../docs/bootstrap-and-handoff.md). Use adopted shared PIOS
 contracts; this Skill cannot grant authority or redefine compatibility.
 
-Read the [CLI agent profile](../../docs/cli-agent-profile.md). Execute this
-Skill through Claude Code CLI or Codex CLI and establish the native Builder
-through one of those CLIs inside the PIOS VM. Do not build or substitute a
-custom agent host, SDK-based agent service or direct-model API reasoning loop.
+Read the [agent profile](../../docs/agent-profile.md). Any capable agent/runtime
+meeting its operating contract can execute this Skill and establish the native
+Builder inside the PIOS VM. Claude Code CLI and Codex CLI are recommended
+reference options and initial test targets. Claim “tested with” only for recorded
+versions, scenarios and results; this Skill does not certify a runtime.
 
 ## Select the task and authority
 
@@ -25,7 +26,7 @@ For an existing instance, inspect its current responsibility and handoff record
 before any mutation. Do not replay setup or create another Core merely because
 an earlier setup session ended. A request to check is not general repair authority.
 
-For setup, establish the authorized target, owner/principal, selected CLI and its authorized account/service connection,
+For setup, establish the authorized target, owner/principal, selected agent/runtime and its authorized account/service connection,
 resource/spending limits, source/data scope and recovery route. Reuse explicit
 choices and existing valid grants. Ask only for required missing decisions;
 provider access is not spending permission. Keep credentials out of transcripts.
@@ -36,17 +37,17 @@ provider access is not spending permission. Keep credentials out of transcripts.
    [golden image](../../docs/golden-image.md). If no tested artifact/profile exists,
    state that limitation; implement a selected profile only within the owner's
    actual development/deployment authorization. Never invent a download or command.
-2. Record the exact OS, Claude Code CLI or Codex CLI, dependency and foundation versions. Establish
+2. Record the exact OS, agent/runtime, dependency and foundation versions. Establish
    unique owner/instance identity through a protected setup channel and preserve
    an independent owner administration/recovery route.
 3. Put the shared native Builder Skill and durable operating context in the VM.
-   Load them through the selected CLI's supported mechanisms and verify actual
+   Load them through the selected agent's supported mechanisms and verify actual
    instruction loading. Record its real entry and restart/re-entry procedure.
-   A copied Skill or CLI version check alone does not prove a working Builder.
-   Use the owner's authorized CLI connection and retain permission controls.
-4. Realize the minimal conversation/intake/retrieval path through the native CLI.
-   This is sufficient for both starting routes. Browser/machine interfaces are
-   optional and must not introduce another agent engine. Keep acceptance, original
+   A copied Skill or agent version check alone does not prove a working Builder.
+   Use the owner's authorized agent connection and retain permission controls.
+4. Realize the minimal conversation/intake/retrieval path through the native agent's
+   usable interface. This is sufficient for both starting routes. Browser/machine
+   adapters are optional and follow the same authority and capability contracts. Keep acceptance, original
    evidence and Derived processing distinct; record real capability availability.
 5. Establish the declared independent copy and recovery-material access. Exercise
    synthetic acceptance, exact readback, restart and restoration. Retain results
@@ -56,10 +57,10 @@ provider access is not spending permission. Keep credentials out of transcripts.
 
 Prepare the handoff record specified in the handoff contract. Have the native
 [Builder](../pios-liquid-builder/SKILL.md) read it and execute a fresh request
-in a native Claude Code or Codex CLI session with its own durable context, tools
+in a native agent session with its own durable context, tools
 and delegated identity. Obtain its durable
 acceptance, quiesce the setup writer, commit the responsibility transition and
-retire only the agreed setup credentials/jobs. Preserve native CLI account
+retire only the agreed setup credentials/jobs. Preserve native agent account
 configuration and the owner's recovery access. Check native operation after
 installer disconnection and VM restart/re-entry; report manual versus automated
 startup honestly.

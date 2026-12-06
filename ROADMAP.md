@@ -12,7 +12,7 @@ This is the roadmap for the shared PIOS Solo Liquid blueprint and reference work
 
 ## Current milestone
 
-Owner direction on December 5, 2026 selects a separate repository and master under the peecos ecosystem. The concept and public repository are established; peecos.org publication remains open. The owner additionally selects initial interfaces, explicit transfer to the native Builder, external-agent standby and a minimal golden-image option. Bootstrap design proceeds while website publication awaits its separate publish step. The owner now restricts all setup and native PIOS agents to Claude Code CLI or Codex CLI. This selects the permitted agent implementations; exact versions, authentication/billing and live instance activation remain unselected.
+Owner direction on December 5, 2026 selects a separate repository and master under the peecos ecosystem. The concept and public repository are established; peecos.org publication remains open. The owner additionally selects initial interfaces, explicit transfer to the native Builder, external-agent standby and a minimal golden-image option. Bootstrap design proceeds while website publication awaits its separate publish step. On December 6, 2026, the owner opens agent choice to any capable agent meeting the PIOS operating contract. Claude Code CLI and Codex CLI are recommended reference options and initial test targets, not exclusive requirements or already VM-validated profiles. Exact versions, authentication/billing and live instance activation remain unselected.
 
 ## Publication checkpoint — December 5, 2026
 
@@ -30,7 +30,7 @@ level or a change to an existing owner's production roadmap.
 | Step | Status | Acceptance |
 | --- | --- | --- |
 | 2a. Define the starting contract | Complete — documentation validated | Public initial-interface contracts, bootstrap and native Builder Skills, handoff/re-entry rules and golden-image requirements agree on a verifiable first-use outcome. |
-| 2b. Prove fresh-VM bootstrap | Planned | Record one selected Claude Code CLI or Codex CLI profile and a reproducible setup run; native Builder handles a fresh owner request after setup-agent access is withdrawn; exact item retrieval survives restart and independent recovery. |
+| 2b. Prove fresh-VM bootstrap | Planned | Record one selected agent/runtime profile and a reproducible setup run; native Builder handles a fresh owner request after setup-agent access is withdrawn; exact item retrieval survives restart and independent recovery. |
 | 2c. Build and prove the golden image | Planned | Publish a reproducible, unbound minimal image with provenance, checksum and support scope; two independent boots have unique identities and no inherited credentials; the same 2b acceptance passes. |
 
 One working first-use capability is sufficient. Browser, conversation and
@@ -53,7 +53,10 @@ This completes documentation step 2a. Fresh-VM operation, native independence,
 restart/recovery and image boot acceptance have not been demonstrated. Steps
 2b/2c remain open; no operating profile or image is advertised as released.
 
-## CLI agent correction — December 5, 2026
+## CLI agent correction — December 5, 2026 (historical)
+
+The exclusive rule below was superseded by the December 6 revision. It records
+the direction and validation scope at that earlier checkpoint, not current eligibility.
 
 All setup and native PIOS agents must execute through **Claude Code CLI or
 Codex CLI**. PIOS roles are documented responsibilities realized by these
@@ -75,9 +78,32 @@ must verify the selected CLI, instruction loading, durable context, owner access
 restart/re-entry and setup-to-native handoff. No CLI install or VM proof is
 claimed by this correction.
 
+## Open agent choice — December 6, 2026
+
+Master 0.4 opens setup and native roles to any capable agent/runtime that meets
+owner authority, durable PIOS context, native handoff, information continuity
+and recovery requirements. Claude Code CLI and Codex CLI are recommended
+reference options and intended initial test targets. Other implementations are
+eligible; recommendation, eligibility and measured validation are separate facts.
+
+This revises step 2a and the profile selection in 2b; the first-use and recovery
+exit conditions are unchanged. Use “tested with” only alongside an exact
+version/platform, test scope/date, results and evidence. Current validation is
+of documentation, Skills and website publication; no agent has yet passed the
+Solo Liquid VM acceptance exercise in this repository. The former CLI-only and
+agent-framework exclusions are superseded. Agent choice alone grants no new
+access, deployment, spending or change to an existing instance.
+
+Both Skills and all 43 local document links validate. HTML structure and anchors,
+all 13 website tests, TypeScript, the production build and exact-source projection
+checks pass. One combined independent publication review found no material issues.
+These are documentation/publication results, not runtime acceptance. The live
+peecos.org routes still show the prior site's 404 page on December 6, 2026;
+the separate Lovable publish step remains open. Milestone completion is unchanged.
+
 ## Next work
 
-Select one authorized Claude Code CLI or Codex CLI profile and implement the 2b first-use loop. Reuse that exact baseline for the golden image
+Select one authorized agent/runtime profile, preferably a recommended reference option, and implement the 2b first-use loop. Reuse that exact baseline for the golden image
 in 2c. Provider, model, spending and personal-data decisions belong to the
 implementation run; no provider account or image artifact is selected here.
 

@@ -2,7 +2,7 @@
 
 **PIOS is the blueprint. Liquid Software is how an individual instance takes shape through use.**
 
-PIOS Solo Liquid starts from a minimal owner-controlled VM, the PIOS blueprint and **Claude Code CLI or Codex CLI** as its agent. A native **Builder** develops the capabilities that actual use calls for. A capability may be fulfilled by an agent, a documented Skill, existing tools, dedicated software or a combination.
+PIOS Solo Liquid starts from a minimal owner-controlled VM, the PIOS blueprint and an owner-selected capable agent. A native **Builder** develops the capabilities that actual use calls for. A capability may be fulfilled by an agent, a documented Skill, existing tools, dedicated software or a combination.
 
 This repository is the canonical source for the **PIOS Solo Liquid master**, a distinct implementation approach within PIOS. The shared [PIOS framework](https://github.com/peecos/pios) remains authoritative for PIOS-wide architecture and contracts. [Liquid Software](https://valto.github.io/liquid/) supplies the principles of information continuity, adaptive interfaces, capability economics and stable evolution.
 
@@ -30,23 +30,27 @@ The VM houses PIOS itself. Independent applications and assistants use it throug
 
 ## Current status
 
-The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged into the website source; the live website still awaits its separate Lovable publish step as of December 5, 2026.
+The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged into the website source; the live website still awaits its separate Lovable publish step as of December 6, 2026.
 
-Version **0.3**, dated **December 5, 2026**, requires Claude Code CLI or Codex CLI for setup and native PIOS agents. It retains the interface contracts, bootstrap/Builder Skill drafts, native handoff, external standby and golden-image design; CLI interaction is sufficient for first use. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
+Version **0.4**, dated **December 6, 2026**, allows any capable agent/runtime meeting the PIOS operating contract. **Claude Code CLI and Codex CLI are recommended reference options and initial test targets.** Recommendation is not a claim of completed VM validation. The interface contracts, bootstrap/Builder Skill drafts, native handoff, external standby and golden-image design apply to every selected implementation; a usable native agent interface is sufficient for first use. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
 
 ## Starting interfaces and setup
 
-The first interaction is native Claude Code or Codex CLI conversation in the
-PIOS VM: give PIOS one item, retrieve it and inspect what is available. PIOS
-roles live in shared instructions and Skills, with durable instance context.
-A browser console or machine adapter is optional and uses the same governed
-capabilities. A protected owner recovery route remains available. No custom
-agent platform, SDK-based agent host or separate direct-API reasoning loop
-is part of this profile; ordinary tools and capability code remain permitted.
+The first interaction is conversation with native PIOS in its VM: give it one
+item, retrieve it and inspect what is available. The recommended Claude Code
+CLI or Codex CLI path can use a protected terminal; another selected agent may
+supply a different usable native interface. PIOS roles live in shared
+instructions and Skills, with durable instance context. A browser console or
+machine adapter is optional and uses the same governed capabilities. A protected
+owner recovery route remains available independently of fresh model inference.
+
+The [agent profile](docs/agent-profile.md) separates eligibility, recommendations
+and actual test coverage. “Tested with” must identify the version/platform,
+scenario, date, results and evidence; no Solo Liquid VM profile is validated yet.
 
 Read the requirements and instruction drafts:
 
-- [Claude Code CLI / Codex CLI agent profile](docs/cli-agent-profile.md)
+- [Agent choice, recommended references and validation evidence](docs/agent-profile.md)
 - [First interfaces and their Liquid contracts](docs/initial-interfaces.md)
 - [Bootstrap, native acceptance and external-agent standby](docs/bootstrap-and-handoff.md)
 - [Minimal golden-image profile and release evidence](docs/golden-image.md)
