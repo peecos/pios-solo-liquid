@@ -94,6 +94,13 @@ Solo Liquid VM acceptance exercise in this repository. The former CLI-only and
 agent-framework exclusions are superseded. Agent choice alone grants no new
 access, deployment, spending or change to an existing instance.
 
+Both Skills and all 43 local document links validate. HTML structure and anchors,
+all 13 website tests, TypeScript, the production build and exact-source projection
+checks pass. One combined independent publication review found no material issues.
+These are documentation/publication results, not runtime acceptance. The live
+peecos.org routes still show the prior site's 404 page on December 6, 2026;
+the separate Lovable publish step remains open. Milestone completion is unchanged.
+
 ## Next work
 
 Select one authorized agent/runtime profile, preferably a recommended reference option, and implement the 2b first-use loop. Reuse that exact baseline for the golden image
