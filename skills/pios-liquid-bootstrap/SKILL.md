@@ -24,8 +24,23 @@ on entry, resume or handoff. Resolve position/adoption status separately from th
 current assignment and actual runtime/session/host. Reuse existing Updates/History,
 follow source coverage into newer current work, and keep acknowledgement and unknown
 outcomes explicit. Preserve original operation IDs and scoped writer responsibility.
-A missing position ID remains pending until deliberate adoption; do not promote a
-session ID or create a parallel registry/accumulating summary to fill the gap.
+A role candidate or blank template needs no ID. Deliberate persistent-profile
+creation establishes its stable ID; adoption, assignment, enabling and observed
+runtime remain separate. Do not promote a session ID or create a parallel
+registry/accumulating summary to fill a gap.
+
+
+## Select identities through actual demand
+
+Use the identity companion's creation/adoption contract. Prefer existing Skills,
+tools and bounded execution when sufficient. Create a persistent profile only for
+a justified enduring relationship, distinct mandate/perspective, independence or
+capacity; enable only its adopted, verified assignment. Names and personalities
+are optional, peers remain directly accessible and role labels do not confer rank.
+Do not import a personal roster, create one identity per role or start a model loop
+from a template. Golden images exclude adopted profiles, bindings and owner History.
+Routine authorized work does not wait for a comprehensive registry. Native handoff
+still qualifies the selected Builder and preserves setup quiescence and one writer.
 
 ## Select the task and authority
 
