@@ -1,0 +1,103 @@
+{
+  "repo": "pios-solo-liquid",
+  "name": "PIOS Solo Liquid",
+  "technical_name": "PIOS Solo Liquid",
+  "kind": "PIOS that grows through use",
+  "headline": "Start with a blueprint.\nGrow your PIOS.",
+  "lead": "A personal system shaped by real needs.",
+  "description": "Begin with an owner-controlled environment and a capable native Builder. Let useful capabilities take shape through intelligence, Skills and software.",
+  "status": "Master 0.6 · Blueprint release",
+  "status_detail": "Bootstrap and Builder Skills are published. A qualified runtime and golden-image release remain on the roadmap.",
+  "primary_label": "Read the Liquid master",
+  "primary_url": "master.html",
+  "secondary_label": "View the roadmap",
+  "secondary_url": "https://github.com/peecos/pios-solo-liquid/blob/main/ROADMAP.md",
+  "purpose": "Build only what becomes useful.",
+  "purpose_body": "One person has many different needs. Solo Liquid applies Liquid Software principles to PIOS itself, letting the same information, intelligence and tools serve needs that may never justify a separate application.",
+  "diagram_title": "From need to useful capability.",
+  "diagram": [
+    [
+      "01",
+      "A real need",
+      "Bring a question, file or selected source."
+    ],
+    [
+      "02",
+      "The native Builder",
+      "Use intelligence, a Skill or existing tools."
+    ],
+    [
+      "03",
+      "Your evolving PIOS",
+      "Add durable software where it earns its place."
+    ]
+  ],
+  "diagram_note": "PIOS-native capabilities stay with PIOS. Independent assistants connect through governed interfaces.",
+  "features": [
+    [
+      "A small starting point",
+      "Begin with the blueprint, documented Skills, a chosen capable agent and an owner-controlled environment."
+    ],
+    [
+      "A native Builder",
+      "After verified handoff, the Builder owns native PIOS work; the setup agent remains a bounded backup."
+    ],
+    [
+      "Several ways in",
+      "A usable native agent interface can be first. Files, connectors, MCP and APIs are selected as the implementation grows."
+    ],
+    [
+      "Skills before machinery",
+      "A documented operating capability may be sufficient. Dedicated software follows when it is useful."
+    ],
+    [
+      "Persistent context",
+      "Keep identities, pending work, provenance and existing History across sessions and recovery."
+    ],
+    [
+      "Information beyond the VM",
+      "Separate durable information from a replaceable runtime and prove reconstruction when required."
+    ]
+  ],
+  "steps": [
+    [
+      "Read the operating blueprint",
+      "Choose the starting interface and understand native responsibility."
+    ],
+    [
+      "Prepare a documented handoff",
+      "Use bootstrap and Builder Skills with explicit setup quiescence and native proof ownership."
+    ],
+    [
+      "Verify actual first use",
+      "Demonstrate the selected runtime, instruction loading, useful work and recovery."
+    ]
+  ],
+  "resources": [
+    [
+      "Initial interfaces",
+      "docs/initial-interfaces.md"
+    ],
+    [
+      "Bootstrap Skill",
+      "skills/pios-liquid-bootstrap/SKILL.md"
+    ],
+    [
+      "Builder Skill",
+      "skills/pios-liquid-builder/SKILL.md"
+    ]
+  ],
+  "faqs": [
+    [
+      "Are Claude Code and Codex mandatory?",
+      "They are recommended reference options. Any capable agent may qualify; a tested-with claim applies only to recorded versions, scenarios and results."
+    ],
+    [
+      "Is a browser dashboard required to begin?",
+      "The chosen agent’s usable native interface is sufficient. A protected terminal can serve the recommended CLIs, with additional interfaces added when useful."
+    ]
+  ],
+  "site_url": "https://peecos.github.io/pios-solo-liquid/",
+  "source_url": "https://github.com/peecos/pios-solo-liquid",
+  "master": "index.html"
+}
