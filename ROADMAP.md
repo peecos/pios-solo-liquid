@@ -144,3 +144,11 @@ owner-neutral. Shared-host composition consumes this source through a pin.
 Publication/Skill alignment changes no runtime acceptance exit. Milestone 0 is
 complete; 1 website publication and 2 bootstrap remain current as recorded above;
 3 growth and 4 continuity/economics remain planned.
+
+## Dedicated product site — December 8, 2026
+
+Owner-promoted publication milestone, current: a dedicated GitHub Pages product
+site under the peecos umbrella with canonical master/source authority preserved.
+Agent VM Starter uses the nickname Staff in a Box. Exit: reviewed static site,
+useful product/source/master links, mobile/no-JavaScript checks and verified live
+publication. Runtime acceptance, agent activation and image exits stay unchanged.

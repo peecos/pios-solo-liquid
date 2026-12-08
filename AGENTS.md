@@ -33,3 +33,10 @@ Apply the December 8 PIOS persistent-agent semantics through the identity compan
 Publish generic architecture, recipes, Skills, contracts and attributable evidence only. Exclude owner-specific records, internal hostnames, private operating instructions, credentials and raw discussion transcripts. A public blueprint does not activate services, create grants or authorize spending.
 
 Retain attribution to Valto Loikkanen and distinguish AI-assisted writing from measured implementation results.
+
+## Product website
+
+site/ owns the dedicated product presentation. Root index.html remains the
+technical master source; the Pages artifact serves its exact bytes at master.html.
+Do not turn marketing copy or product-site metadata into runtime acceptance.
+Validate with site/build.py and site/check.py and preserve legacy master access.

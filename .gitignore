@@ -5,3 +5,6 @@ node_modules/
 .env.*
 private/
 evidence-private/
+
+# Generated product-site artifact
+/_site/
